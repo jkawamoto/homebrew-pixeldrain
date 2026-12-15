@@ -5,21 +5,21 @@
 class Pixeldrain < Formula
   desc "Share files with decentralized cloud storage."
   homepage "https://jkawamoto.github.io/go-pixeldrain/"
-  version "0.9.3"
+  version "0.9.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/jkawamoto/go-pixeldrain/releases/download/v0.9.3/pd_0.9.3_darwin_amd64.tar.gz"
-      sha256 "f6ab554cf2419eb7b323abf65601dcdb2b9936cd6fca341295ec3bff08d15342"
+      url "https://github.com/jkawamoto/go-pixeldrain/releases/download/v0.9.4/pd_0.9.4_darwin_amd64.tar.gz"
+      sha256 "af4c5e5f4b56a216a9a74bc16789d6576bebfe9e586db7ab9b6c86f2769597e8"
 
       define_method(:install) do
         bin.install "pd"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/jkawamoto/go-pixeldrain/releases/download/v0.9.3/pd_0.9.3_darwin_arm64.tar.gz"
-      sha256 "6520ac9c02943cf695431f711ebc1dbd017af727772a5a451afe266b561824aa"
+      url "https://github.com/jkawamoto/go-pixeldrain/releases/download/v0.9.4/pd_0.9.4_darwin_arm64.tar.gz"
+      sha256 "77977d91ee090513de112c5d29233b893cc215d7735bc5025911995e39bee3db"
 
       define_method(:install) do
         bin.install "pd"
@@ -29,15 +29,15 @@ class Pixeldrain < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jkawamoto/go-pixeldrain/releases/download/v0.9.3/pd_0.9.3_linux_amd64.tar.gz"
-      sha256 "736edaaa4f809cb14915da5835a3754661c10babbd523289b25f9e5180b8abc2"
+      url "https://github.com/jkawamoto/go-pixeldrain/releases/download/v0.9.4/pd_0.9.4_linux_amd64.tar.gz"
+      sha256 "79e1ced20927429e82c9410eab89202bf8957a1b9b82701d15c0df8a9fa8beca"
       define_method(:install) do
         bin.install "pd"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jkawamoto/go-pixeldrain/releases/download/v0.9.3/pd_0.9.3_linux_arm64.tar.gz"
-      sha256 "8c990d0e776ff315a68697e0f1f271ecf41b8a7fe121a3400a6657f17c2b5aee"
+      url "https://github.com/jkawamoto/go-pixeldrain/releases/download/v0.9.4/pd_0.9.4_linux_arm64.tar.gz"
+      sha256 "d4ed3cd30e5933df130acd94fd31b8ff0b37625b04455c7394a896983d191a3e"
       define_method(:install) do
         bin.install "pd"
       end
